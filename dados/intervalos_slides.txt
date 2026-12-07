@@ -1,0 +1,12 @@
+# Weighted Interval Scheduling - exemplo dos slides 6 e 8
+# formato: nome inicio(s) termino(f) [valor(v)]  -- sem valor, v = 1
+# Ordenados por termino, a..h viram os jobs 1..8 do slide 8:
+#   1=b 2=c 3=a 4=e 5=d 6=f 7=g 8=h
+a 0 6
+b 1 4
+c 3 5
+d 3 8
+e 4 7
+f 5 9
+g 6 10
+h 8 11
