@@ -64,7 +64,17 @@ Os arquivos de `dados/` podem ser editados, e as telas também carregam arquivos
 
 ## Screenshots
 
+### Menu principal
+![menu](image.png)
+
+### Roteiro do dia
+![interval-scheduling](image-1.png)
+
+### Arrumar a mochila
+![knapsack](image-2.png)
+
 ## Vídeo
+https://youtu.be/Nm0hlxGLEPM
 
 ## Instalação
 Linguagem: Python 3.8+ (apenas biblioteca padrão, nada para instalar).
