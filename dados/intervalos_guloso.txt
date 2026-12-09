@@ -1,0 +1,4 @@
+# Slide 7: contraexemplo do guloso por menor término quando há pesos.
+# formato: nome inicio termino valor
+a 0 3 1
+b 0 10 999

@@ -1,0 +1,8 @@
+# Slides 28 a 33: n = 5 itens, W = 11.
+# Primeira linha: W <capacidade>. Depois: nome peso valor
+W 11
+1 1 1
+2 2 6
+3 5 18
+4 6 22
+5 7 28

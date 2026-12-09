@@ -1,0 +1,17 @@
+# Mala de mão do intercâmbio. Pesos em centenas de gramas (12 = 1,2 kg),
+# porque o Knapsack precisa de pesos inteiros (slide 28).
+# O valor é a importância do item, de 1 a 10.
+# Primeira linha: W <capacidade>. Depois: nome peso valor   (use _ no lugar de espaço)
+W 70
+Notebook                 20  10
+Carregador_e_adaptador    3   7
+Documentos_e_passaporte   1  10
+Casaco_impermeável       18   9
+Tênis_extra              12   2
+Kit_de_higiene            8   6
+Câmera                   10   7
+Livro_de_português        6   4
+Presente_para_a_família  15   6
+Roupas_extras            26   9
+Fone_de_ouvido            4   4
+Garrafa_térmica           5   3

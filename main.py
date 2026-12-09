@@ -1,26 +1,17 @@
 """Mochilão: planejador de intercâmbio com programação dinâmica."""
 
-from telas import ui
+from telas import mochila, roteiro, ui
 
-# (código, descrição, seção dos slides)
+# (código, descrição, seção dos slides, tela)
 FUNCIONALIDADES = [
-    ("1", "Roteiro do dia", "6.1 Weighted Interval Scheduling"),
-    ("2", "Tendência do câmbio", "Maior Subsequência Crescente"),
-    ("3", "Arrumar a mochila", "6.4 Knapsack"),
-    ("4", "Você quis dizer?", "6.6 Sequence Alignment"),
-    ("5", "Câmbio e arbitragem", "6.8 Bellman-Ford"),
+    ("1", "Roteiro do dia", "6.1 Weighted Interval Scheduling", roteiro.tela),
+    ("2", "Arrumar a mochila", "6.4 Knapsack", mochila.tela),
 ]
 
 
-def em_construcao(descricao, secao):
-    ui.cabecalho(descricao, secao)
-    print("\n  Em construção.")
-    ui.pausar()
-
-
 def main():
-    opcoes = [(codigo, f"{descricao:<22}[{secao}]") for codigo, descricao, secao in FUNCIONALIDADES]
-    telas = {codigo: (descricao, secao) for codigo, descricao, secao in FUNCIONALIDADES}
+    opcoes = [(codigo, f"{descricao:<20}[{secao}]") for codigo, descricao, secao, _ in FUNCIONALIDADES]
+    telas = {codigo: tela for codigo, _, _, tela in FUNCIONALIDADES}
 
     while True:
         escolha = ui.menu(
@@ -32,7 +23,7 @@ def main():
         if escolha == "0":
             print("\n  Boa viagem!\n")
             break
-        em_construcao(*telas[escolha])
+        telas[escolha]()
 
 
 if __name__ == "__main__":

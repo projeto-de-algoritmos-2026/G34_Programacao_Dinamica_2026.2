@@ -1,0 +1,14 @@
+# Um sábado em Lisboa: cada atividade tem horário (em horas) e uma nota de 1 a 10
+# para o quanto queremos fazer. Duas atividades não podem se sobrepor.
+# formato: nome inicio termino valor   (use _ no lugar de espaço)
+Café_na_Padaria              8  9   3
+Museu_Gulbenkian             9 13   8
+Free_walking_tour_Alfama    10 12   6
+Torre_de_Belém              11 14   7
+Almoço_no_Time_Out          12 14   5
+Pastéis_de_Belém            13 15   6
+Bonde_28                    14 16   4
+Oceanário                   14 18   9
+Pôr_do_sol_no_Miradouro     18 20   7
+Jantar_com_fado             20 23  10
+Bairro_Alto                 21 24   5
